@@ -1,5 +1,8 @@
 # Space Program Data / Telemetry Archive
 
+
+![Space-Program-Data Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains a collection of **archived space program data**, primarily consisting of telemetry logs, processed signal data, and possibly digitized punch card records. The naming conventions (e.g., "Pione", "Sat", "WINKFIELD") suggest a connection to historical satellite tracking or deep space missions, potentially related to the **Pioneer** program or similar NASA/ESA operations.
 
