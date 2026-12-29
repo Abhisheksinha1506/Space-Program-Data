@@ -1,7 +1,28 @@
 # Space Program Data / Telemetry Archive
 
-
 ![Space-Program-Data Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Awk)"]
+        UI["Root Entry"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["Pione-QK7992H-Processed-Alpha, Sat-GFORKS-314N003-Version1.0, Sa"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No automated test suite detected"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Overview
 This repository contains a collection of **archived space program data**, primarily consisting of telemetry logs, processed signal data, and possibly digitized punch card records. The naming conventions (e.g., "Pione", "Sat", "WINKFIELD") suggest a connection to historical satellite tracking or deep space missions, potentially related to the **Pioneer** program or similar NASA/ESA operations.
